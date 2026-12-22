@@ -1,0 +1,61 @@
+*{
+    box-sizing: border-box;
+}
+h1{
+    background-color: rgb(11, 33, 131);
+    color: rgb(241, 233, 222);
+    position: sticky;
+    top: 0;
+    margin: 0;
+    padding: 20px;
+    height: 60px;
+    
+}
+body{
+    margin: 0;
+    background-color: rgb(214, 187, 136);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+a{
+    text-decoration: none;
+    display: flex;
+    color: rgb(5, 5, 5);
+    width: 220px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+}
+.challenge{
+    background-color: orange;
+    height: 50px;
+    margin-inline: auto;
+    border-radius: 15px;
+    border: 2px solid rgb(5, 5, 5);
+}
+.challenge:hover{
+    background-color: brown;
+}
+footer{
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    margin: 0;
+    color: bisque;
+    background-color: rgb(11, 33, 131);
+}
+body main p{
+    font-size: 2rem;
+}

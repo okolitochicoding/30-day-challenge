@@ -1,0 +1,23 @@
+h1{
+    color: blueviolet;
+} 
+/* element=0,0,1 */
+.heading{
+    color: brown;
+}
+/* class=0,1,0 */
+.box{
+    color:blue
+}
+/* class=0,1,0 */
+#title{
+    color: aqua;
+}
+/* id=1,0,0 */
+body{
+    color: rgb(26, 25, 23);
+    font-family:'Courier New', Courier, monospace;
+    border:solid 1px;
+}
+/* element=0,0,1 */
+

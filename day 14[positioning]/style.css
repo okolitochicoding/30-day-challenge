@@ -1,0 +1,48 @@
+.parent{
+    position: relative;
+}
+.redbox{
+    background-color: hsl(0, 100%, 50%,0.5);
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 45px;
+    left: 59px;
+}
+.bluebox{
+    background-color: rgb(0, 0, 255);
+    height: 150px;
+    width: 250px;
+    position: relative;
+}
+nav a{
+    text-decoration: none;
+    color: beige;
+}
+nav{
+    background-color: rgb(44, 43, 43);
+    height: 100px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav ul{
+    list-style-type: none;
+    overflow: hidden;
+    text-align: center;
+}
+nav ul li{
+    float: left;
+    margin: 30px;
+}
+.top{
+    background-color: black;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 111;
+}
+div a{
+    color: bisque;
+    text-decoration: none;
+}
