@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="haircuts, dye, textures, hairstyles, trim, cuts, kids haircuts, kids Design, hair enhancements, beard trim, braids">
+    <meta name="keywords" content="THE GENT'S BARBER LOUNGE, hair salon, men, groom, male">
+    <meta name="author" content="TOCHI">
+    <link rel="icon" type="image/png" href="media/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Style+Script&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>THE GENT'S BARBER LOUNGE</title>
+</head>
+<body>
+     <header class="grid1">
+        <section class="navbar">
+            <a href=""> <img src="media/logo.png" alt="THE GENT'S BARBER LOUNGE" width="50" height="50"></a>
+            <nav>
+                <ul>
+                    <li><a href="#grid1"> Home</a></li>
+                    <li><a href="#service" >Services</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#contact">Contact us</a></li>
+                </ul>
+            </nav>
+        </section>
+        <h1 >Welcome to THE GENT'S BARBER LOUNGE</h1>
+        <section class="intro">
+            <p class="hea">More Than a Haircut. It's a Statement</p>
+            <p class="hea" id="book"><a href="#book"> Book Appointment</a></p>
+        </section>
+        </header>
+        <main>
+            <section class="service" id="service">
+                <h2>Services</h2>
+                <p>Groom's Classic</p>
+
+                <ul class="services-list">
+                    <li><span>Regular Haircut</span><span>₦6,000</span></li>
+                    <li><span>Regular Haircut & Wash</span><span>₦8,000</span></li>
+                    <li><span>Regular Haircut & Design</span><span>₦10,500</span></li>
+                    <li><span>Regular Haircut, Design & Wash</span><span>₦12,000</span></li>
+                    <li><span>Kids Haircut</span><span>₦4,000</span></li>
+                    <li><span>Kids Haircut & Wash</span><span>₦6,000</span></li>
+                    <li><span>Kids Haircut & Design</span><span>₦8,500</span></li>
+                    <li><span>Kids Haircut, Design & Wash</span><span>₦10,000</span></li>
+                    <li><span>Line up</span><span>₦3,000</span></li>
+                    <li><span>Line up & Enhancement</span><span>₦5,000</span></li>
+                    <li><span>Beard Trim</span><span>₦3,000</span></li>
+                    <li><span>Wash Only</span><span>₦2,000</span></li>
+                    <li><span>Braids</span><span>₦20,000</span></li>
+                </ul>
+                <section class="gallery">
+                    <figure class="hairstyles">
+                        <img src="media/hair1.jpg" alt="some of our work" width="100%" height="200px">
+                    </figure>
+                    <figure class="hairstyles">
+                        <img src="media/hair2.jpg" alt="some of our work" width="100%" height="200px">
+                    </figure>
+                    <figure class="hairstyles">
+                        <img src="media/hair3.jpg" alt="some of our work" width="100%" height="200px">
+                    </figure>
+                    <figure class="hairstyles">
+                        <img src="media/hair4.jpg" alt="some of our work" width="100%" height="200px">
+                    </figure>
+                </section>
+            </section >
+            <h3 id="About">About</h3>
+            <p class="abt">At The Gent's Barber Lounge, we believe every man deserves to look sharp and feel confident. We are dedicated to providing exceptional grooming services, from clean fades and precision haircuts to beard grooming and styling.
+
+            Our goal is to combine skill, creativity, and attention to detail to give every client a grooming experience worth coming back for.
+
+            Whether you're preparing for a special occasion or simply maintaining your signature look, we're here to help you look your best.
+
+            Your Style. Our Craft. Your Confidence.</p>
+            <section class="bua">
+                <h3 id="book">Book your Appointment</h3>
+                <form action="/submit" method="post">
+                    <label for="name">Full Name*</label>
+                    <p><input type="text" class="fe" id="name" name="name" required placeholder="Full Name" maxlength="20"></p>
+                    <label for="gender">Gender*</label>
+                    <p><input type="radio" class="re" id="male" name="gender" required>
+                    <label for="male" class="le">Male</label>
+                    <input type="radio" class="re" id="Female" name="gender">
+                    <label for="Female" class="le">Female</label>
+                    <input type="radio" class="re" id="others" name="gender">
+                    <label for="others" class="le">Others</label></p>
+                    <label for="phone">Phone Numbar*</label>
+                    <p><input type="tel" class="fe" id="phone" name="phone" maxlength="11" placeholder="08011111110" required></p>
+                    <label for="email">Email*</label>
+                    <p><input type="email" class="fe" id="email" name="email" required placeholder="gentcustomerservice@gmail.com"></p>
+                    <label for="addy">Address*</label>
+                    <p><textarea id="addy" name="addy" maxlength="200" rows="8" cols="50" placeholder="Tyoe your address here...."></textarea></p>
+                    <label for="sr">Service Required*</label>
+                    <p><textarea id="sr" name="sr" maxlength="50" rows="6" cols="50" placeholder="Describe what you need"></textarea></p>
+                    <button type="submit">BOOK US</button>
+                </form>
+            </section>
+        </main>
+        <footer class="foot">
+            <section class="foo" id="contact">
+                <h5>Find us</h5>
+                <p>8P (A) Oroke Drive, Ikoyi, Lagos</p>
+                <p>617 Akanni Bashorun Street Lekki Phase 1, Lagos</p>
+            </section>
+            <section class="foo">
+                <h5>Contact us</h5>
+                <p><a href="tel:=23467698333871">Call Us</a></p>
+                <p><a href="mailto:okoli5678@gmail.com">Email Us</a></p>
+                <p><a href="https//wa.me/:+2348037265158" target="blank"><img src="media/whatsapp_logo.png" width="25" height="25" alt="WHATSAPP"> </a>
+                <a href="https://x.com/adapt7777" target="_blank"><img src="media/X_logo.png" alt="follow on X" width="25"height="25" ></a>
+                <a href="https://www.linkedin.com/in/okoli-tochi-76927244a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="blank"><img src="media/linkedin_logo.png" alt="follow on linkedin" width="25" height="25"> </a> 
+                </p>
+            </section>
+            <section>
+                <p>&copy; 2026 Okoli Tochi. Design by Okoli.
+                    All rights reserved
+                </p>
+            </section>
+        </footer>
+</body>
+</html>

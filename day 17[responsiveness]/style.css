@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.tnav a{
+  text-decoration: none;
+  color:  rgb(233, 61, 190);
+  padding: 20px;
+}
+.tnav ul{
+  list-style: none;
+}
+.list{
+  display: flex;
+  flex-direction: row;
+  @media(width>=48rem){
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 10px;
+    font-size: 1.5rem;
+  @media(width>=64rem){
+    font-size: 2rem;
+    gap: 20px;
+  }
+  }
+}
+.gallery{
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns:1fr;
+    gap: 10px;
+    grid-template-areas: "tee1" "tee2" "tee3" "tee4" "tee5" "tee6";
+    justify-items: center;
+    @media(width >=48rem){
+      grid-auto-flow: column;
+      grid-template-columns: 1fr 1fr;
+      grid-template-areas: "tee1 tee2" "tee3 tee4" "tee5 tee6";
+    }
+    @media(width>=64rem){
+      grid-template-columns: repeat(3,1fr);
+      grid-template-areas: "tee1 tee2 tee3" "tee4 tee5 tee6";
+    }
+}
+.images{
+  width: 85%;
+  height: 12.5rem;
+
+  &:nth-child(1){
+    grid-area: tee1;
+  } 
+    &:nth-child(2){
+    grid-area: tee2;
+  } 
+    &:nth-child(3){
+    grid-area: tee3;
+  } 
+    &:nth-child(4){
+    grid-area: tee4;  
+  } 
+    &:nth-child(5){
+    grid-area: tee5;
+  } 
+    &:nth-child(6){
+    grid-area: tee6;  
+  } 
+}
+
+.body{
+  background: linear-gradient(to right,rgb(39, 3, 68),rgb(85, 15, 112),rgb(136, 23, 98));
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: grid;
+  grid-template-columns:1fr;
+  grid-template-rows: auto 1fr 0.5fr auto;
+  grid-template-areas: "hdr"
+                       "main"
+                       "aside"
+                       "fotr";
+  min-height: 100vh;
+  @media(width>=64rem){
+    grid-template-columns: 1fr 25rem;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: "hdr hdr" "main aside" "fotr fotr";
+  }
+}
+.el{
+  &:nth-child(1){
+    grid-area:hdr;
+    color: rgb(231, 24, 180);
+  }
+    &:nth-child(2){
+    grid-area:main ;
+  }
+    &:nth-child(3){
+    grid-area:aside ;
+    background-color: aqua;
+    border-radius: 20px;
+    justify-self:center;
+    padding: 20px;
+    margin: 10px;
+  }
+    &:nth-child(4){
+    grid-area: fotr;
+    justify-self: center;
+  }
+}
+h1{
+  font-size: 1.5rem;
+  text-align: center;
+  padding: 10px;
+  color: rgb(233, 61, 190);
+  @media(width>=48rem){
+    font-size: 2.5rem;
+  }
+}

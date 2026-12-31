@@ -1,0 +1,24 @@
+body {
+    background-color: rgb(207, 27, 198);
+    text-align: center;
+    padding-top: 50px;
+    transition: background-color 4.5s;
+}
+
+button {
+    padding: 12px 20px;
+    cursor: pointer;
+}
+.highlight {
+    color: palevioletred;
+    background-color: lightyellow;
+    padding: 10px;
+}
+ul{
+    list-style-type: none;
+    text-align: start;
+}
+img{
+    display: flex;
+    align-items: start;
+}

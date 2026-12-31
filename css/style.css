@@ -1,0 +1,113 @@
+*{
+    box-sizing: border-box;
+}
+h1{
+    background-image:url(../mainmedia/luffyDF.png);
+    background-size: cover;
+    color: rgb(241, 233, 222);
+    position: sticky;
+    top: 0;
+    margin: 0;
+    padding: 20px;
+    height: 60px;
+    font-family: "Limelight", sans-serif;
+    @media(width <= 30rem){
+        font-size: 1.2rem;
+    }
+    @media(min-width:30rem)and(max-width:55rem){
+        font-size:1.6rem ;
+    }
+    
+}
+body{
+    margin: 0;
+    background: linear-gradient(to right,rgb(39, 3, 68),rgb(85, 15, 112),rgb(136, 23, 98));
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.all a{
+    text-decoration: none;
+    display: flex;
+    color: rgb(5, 5, 5);
+    width: 220px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+}
+.challenge{
+    background-color: rgb(8, 139, 133);
+    display: inline-block;
+    height: 50px;
+    margin-inline: auto;
+    border-radius: 15px;
+    border: 2px solid rgb(5, 5, 5);
+    transition-property: all;
+    transition-duration: 0.5s;
+    transition-delay:0;
+    transition-timing-function: ease-in;
+}
+.challenge:hover{
+    background-color: rgb(27, 29, 139);
+    transform: scale(1.2);
+}
+.challenge:active{
+   background-color: rgb(11, 12, 83); 
+}
+footer{
+    text-align: center;
+    position: relative;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+    bottom: 0;
+    margin: 0;
+    color: rgb(255, 228, 196,0.5);
+    background-image:url(../mainmedia/luffyDF.png);
+    background-size: cover;
+}
+
+main p{
+    font-size: 1.7rem;
+    color: rgb(0, 0, 0,0.9);
+    font-family: "Merriweather", serif;
+    margin-left: 10px;
+    @media(width <= 30rem){
+        font-size: 0.9rem;
+    }
+    @media(min-width:30rem)and(max-width:55rem){
+        font-size:1.3rem ;
+    }
+}
+#html, #css, #java{
+    background-color: transparent;
+    border: 0;
+    color: rgb(0, 0, 0,0.7);
+    font-size: 2rem;
+    font-family: "Merriweather", serif;
+    @media(width <= 30rem){
+        font-size: 1.2rem;
+    }
+    @media(min-width:30rem)and(max-width:55rem){
+        font-size:1.6rem ;
+    }
+}
+#java:hover, #css:hover, #html:hover{
+    transform: none;
+}
+.social{
+    display:flex;
+    gap: 10px;
+}

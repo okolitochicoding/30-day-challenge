@@ -1,0 +1,319 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0;
+}
+.grid1{
+    background-image: url(../media/head-background.png);
+    --tcolor:#e2ceb4;
+    background-size: cover;
+    color:var(--tcolor);
+    height: 40rem;
+    text-align: center;
+    @media(width<=30rem){
+        height:20rem;
+    }
+    @media(min-width: 30rem) and (max-width: 55rem){
+        height:30rem;
+    }
+}
+h1{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 20rem;
+    font-size: 3.5rem;
+    font-family: "Cinzel Decorative", serif;
+    
+    @media(width<=30rem){
+        font-size: 1rem;
+        height:8rem;
+    }
+    @media(min-width: 30rem) and (max-width: 55rem){
+        font-size: 2rem;
+        height:10rem;
+    }
+}
+.intro{
+    display: flex;
+    row-gap: 2em;
+    flex-direction: column;
+    align-items: center;
+    height: 15rem;
+    font-family: "Style Script", cursive;
+    @media(width<=30rem){
+        row-gap: 1rem;
+        height:10rem;
+    }
+    @media(min-width: 30rem) and (max-width: 55rem){
+        row-gap: 1.5rem;
+        height:10rem;
+    }
+}
+.hea{
+    width: 30%;
+    height: 4rem;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    @media(width<=30rem){
+        font-size: 0.1rem;
+        width: 50%;
+        height:2rem;
+    }
+    @media(min-width: 30rem) and (max-width: 55rem){
+        font-size: 1.5rem;
+        height:3.5rem;
+    }
+}
+.hea a{
+    text-decoration: none;
+    display: flex;
+    color: var(--tcolor);
+    border: 2px solid var(--tcolor);
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color:rgb(43, 11, 11) ;
+}
+
+nav a{
+    text-decoration: none;
+    display: inline-block;
+    color:var(--tcolor);
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+    transition-delay: 0;
+    &:hover{
+        transform: scale(1.5);
+    }
+    &:active{
+        transform: scale(1.5);
+    }
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.navbar{
+    background: rgba(70, 52, 38, 0.30);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-size: 1.5rem;
+    display: flex;
+    width: 100%;
+
+}
+.navbar img{
+    width: 90px;
+    height: 90px;
+    @media(width<=30rem){
+        width: 40px;
+        height:40px;
+    }
+    @media(min-width: 30rem) and (max-width: 55rem){
+        font-size:65px;
+        height:65px;
+    }
+}
+.navbar nav{
+    flex-grow: 1;
+    margin-bottom: 20px;
+    
+    @media(width<=30rem){
+        margin-bottom: 10px;
+        font-size: 1rem;
+    }
+}
+
+.services-list{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.services-list {
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+}
+.services-list li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.service p{
+    text-align: center;
+}
+.fe{
+    width: 60%;
+    height: 3em;
+}
+.re{
+    margin-left: 0;
+    margin-right: 0;
+}
+.le{
+    margin-left: 0;
+    margin-right: 5em;
+    @media(width<=30rem){
+        margin-right: 2rem;
+    }
+}
+input,textarea{
+    background-color: rgb(77, 47, 27,0.9);
+    color: wheat;
+    transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: ease;
+    transition-delay: 0;
+    &:focus{
+        outline: 2px solid rgba(252, 251, 250, 0.9);
+        outline-offset: 3px ;
+        
+    }
+
+}
+textarea{
+    @media(width<=30rem){
+        margin: 0;
+        width: 60%;
+        height: 80px;
+    }
+}
+button{
+    font-size: 1.2rem;
+    background-color: gray;
+    color:rgb(43, 11, 11) ;
+    width: 30%;
+    height: 4em;
+    border: 1px solid rgb(43, 11, 11);
+    display: block;
+    margin: 0 auto;
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+    transition-delay: 0;
+    @media(width<=30rem){
+        height: 2rem;
+        font-size: 0.9rem;
+    }
+    @media(min-width: 30rem) and (max-width: 55rem){
+        font-size: 1.2rem;
+        height:2.5rem;
+    }
+    &:hover{
+        background-color: rgb(58, 57, 57);
+    }
+    &:active{
+        transform: scale(1.2);
+    }
+}
+.foot{
+    background-color: rgb(43, 24, 11) ;
+    color: gray;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    grid-template-areas:"foo1 foo2" "foo3 foo3";
+}
+.foo{
+
+    &:nth-child(1){
+    grid-area: foo1;
+    }
+    &:nth-child(2){
+    grid-area: foo2;
+    }
+    &:nth-child(3){
+    grid-area: foo3;
+    }
+}
+.foo a{
+    text-decoration: none;
+    color: gray;
+}
+.foo p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.services-list, .abt, input, textarea,.foo{
+    margin: 15px 15px;
+}
+main{
+    font-family: "Cormorant Upright", serif;
+}
+.abt{
+    width: 40%;
+    height: 250px;
+    margin: 0 auto;
+    line-height: 1.6rem;
+    @media(width<=30rem){
+        margin: 0;
+        width: 100%;
+        height: 300px;
+    }
+    @media(min-width: 30rem) and (max-width: 55rem){
+        height:350px;
+    }
+
+}
+h2{
+    margin: 18px;
+    font-size: 2.2rem;
+}
+h3{
+    margin: 18px;
+    font-size: 1.5rem;
+}
+h3{
+    border-top: 2px solid rgb(43, 11, 11) ;
+}
+.service p{
+    font-size: 1.5rem;
+}
+body{
+    background-color: rgb(190, 163, 127);
+}
+.bua{
+    height: 58rem;
+}
+#book{
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+    transition-delay: 0;
+    &:hover{
+        transform: scale(1.5);
+    }
+    &:active{
+        transform: scale(1.5);
+    }
+}
+.gallery{
+    display: flex;
+    flex-direction: rows;
+    width: 100%;
+    justify-content: space-evenly;
+    background-color:rgb(43, 11, 11);
+}
+.hairstyles img{
+    width: 20rem;
+    @media(width<=30rem){
+        width: 5rem;
+        height: 120px;
+    }
+    @media(min-width: 30rem) and (max-width: 45rem){
+        width: 7.5rem;
+    }
+    @media(min-width: 45rem) and (max-width: 79.2rem){
+        width: 11rem;
+    }
+}
