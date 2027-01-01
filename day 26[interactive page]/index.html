@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia Challenge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>TRIVIA CHALLENGE</h1>
+        <p>Test your knowledge!</p>
+    </header>
+
+    <main>
+
+        <section class="quiz-container">
+
+            <div class="quiz-info">
+                <p id="questionNumber">Question 1 of 10</p>
+                <p id="score">Score: 0</p>
+            </div>
+
+            <form id="quizForm">
+
+                <fieldset>
+                    <legend id="question">
+                        Your question will appear here.(pick B)
+                    </legend>
+
+                    <div id="options">
+
+                        <label>
+                            <input type="radio" name="answer" value="A">
+                            <span id="optionA">Option A</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="answer" value="B">
+                            <span id="optionB">Option B</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="answer" value="C">
+                            <span id="optionC">Option C</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="answer" value="D">
+                            <span id="optionD">Option D</span>
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+                <p id="feedback" aria-live="polite"></p>
+
+                <button type="submit" id="submitButton">
+                    Submit Answer
+                </button>
+
+            </form>
+
+            <button type="button" id="nextButton" hidden>
+                Next Question
+            </button>
+
+        </section>
+
+        <section id="resultContainer" hidden>
+            <h2>Quiz Completed!</h2>
+
+            <p id="finalScore"></p>
+
+            <button type="button" id="restartButton">
+                Restart Quiz
+            </button>
+        </section>
+
+    </main>
+    
+     <footer>
+        <p>&copy; 2027 Okoli Tochi.  All rights reserved</p>
+        <p class="social"><a href="https//wa.me/:+2348037265158" target="blank"><img src="media/whatsapp_logo.png" width="25" height="25" alt="WHATSAPP"> </a><a href="https://x.com/adapt7777" target="_blank"><img src="media/X_logo.png" alt="follow on X" width="25"height="25" ></a><a href="https://www.linkedin.com/in/okoli-tochi-76927244a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="blank"><img src="media/linkedin_logo.png" alt="follow on linkedin" width="25" height="25"></a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

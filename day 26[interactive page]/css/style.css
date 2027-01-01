@@ -1,0 +1,196 @@
+* {
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    main {
+        padding: 30px 15px;
+    }
+
+    .quiz-container,
+    #resultContainer {
+        padding: 20px;
+    }
+
+    #question {
+        font-size: 1.05rem;
+    }
+
+    .quiz-info {
+        font-size: 0.9rem;
+    }
+
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #19002e, #3c096c, #7209b7);
+    color: #ffffff;
+}
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: rgba(20, 0, 35, 0.65);
+    border-bottom: 2px solid #e0aa3e;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: 3px;
+    color: #ffd166;
+}
+
+header p {
+    margin-bottom: 0;
+    color: #e5d5f5;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.quiz-container,
+#resultContainer {
+    width: 100%;
+    max-width: 650px;
+    padding: 30px;
+    background: #240046;
+    border: 1px solid #9d4edd;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    color: #ffd166;
+    font-weight: bold;
+}
+
+#question {
+    font-size: 1.2rem;
+    font-weight: bold;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#options label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #3c096c;
+    border: 1px solid #7b2cbf;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#options label:hover {
+    background: #5a189a;
+    border-color: #ffd166;
+}
+#options label:active {
+    background: #5a189a;
+    border-color: #ffd166;
+}
+
+#options input {
+    accent-color: #ffd166;
+    cursor: pointer;
+}
+
+#options label:has(input:checked) {
+    background: #5a189a;
+    border-color: #ffd166;
+}
+
+button {
+    padding: 13px 25px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #e0aa3e;
+    color: #240046;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #ffd166;
+    transform: translateY(-2px);
+}
+
+button:active {
+    background: #ffd166;
+    transform: translateY(-2px);
+}
+
+button:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+
+#feedback {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#resultContainer {
+    text-align: center;
+}
+
+#resultContainer h2 {
+    color: #ffd166;
+}
+
+#finalScore {
+    font-size: 1.3rem;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.success {
+    color: #4ade80;
+}
+
+.error {
+    color: #ff6b6b;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image:url(../media/luffyDF.png) ;
+    background-size: cover;
+    height: 50px;
+    color: rgba(197, 194, 194, 0.5);
+    border-top: 2px solid orange;
+}
+.social{
+    display: flex;
+    gap: 10px;
+}
